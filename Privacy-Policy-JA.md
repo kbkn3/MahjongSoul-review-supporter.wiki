@@ -10,4 +10,4 @@ MahjongSoul Review Supporter はユーザーの設定をご使用の端末内に
 
 制定日　2022年07月12日
 
-言語: [EN](https://github.com/yamadashy/qiita-rainbow-header/wiki/Privacy-Policy) / JA
+言語: [EN](https://github.com/Wabu-K/MahjongSoul-review-supporter/wiki/Privacy-Policy-EN) / JA
